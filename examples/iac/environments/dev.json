@@ -1,0 +1,18 @@
+{
+  "environment": "dev",
+  "components": ["ai-gateway", "orchestrator", "observability"],
+  "resources": [
+    {
+      "name": "ai-gateway-dev",
+      "type": "service",
+      "tags": {"owner": "platform", "cost_center": "ai", "environment": "dev"},
+      "settings": {
+        "encryption_at_rest": true,
+        "encryption_in_transit": true,
+        "public_access": false,
+        "runtime_image": "ghcr.io/org/ai-gateway:1.2.3"
+      }
+    }
+  ]
+}
+

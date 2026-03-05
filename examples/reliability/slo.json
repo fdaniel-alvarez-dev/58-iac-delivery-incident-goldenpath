@@ -1,0 +1,12 @@
+{
+  "services": [
+    {
+      "name": "ai-gateway",
+      "availability_target": 0.999,
+      "p95_latency_ms_target": 250,
+      "error_rate_target": 0.01,
+      "oncall": "ai-platform"
+    }
+  ]
+}
+

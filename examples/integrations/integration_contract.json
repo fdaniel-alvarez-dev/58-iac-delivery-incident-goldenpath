@@ -1,0 +1,13 @@
+{
+  "integration_layer": "ai-gateway",
+  "orchestration": "multi-component-pipeline",
+  "enterprise_connectors": ["mulesoft"],
+  "required_controls": [
+    "authn_authz",
+    "audit_logging",
+    "rate_limiting",
+    "request_validation"
+  ],
+  "notes": "Contract for enterprise integrations. Implementations vary; the platform expectations are consistent."
+}
+

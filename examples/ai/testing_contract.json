@@ -1,0 +1,16 @@
+{
+  "required_test_categories": [
+    "unit",
+    "integration",
+    "performance",
+    "data_quality",
+    "model_evaluation",
+    "bias_checks"
+  ],
+  "minimum_coverage": {
+    "unit": 0.8,
+    "integration": 0.5
+  },
+  "notes": "Contract for AI product testing rigor. In a real org this maps to specific frameworks and datasets; the guardrail stays stable."
+}
+

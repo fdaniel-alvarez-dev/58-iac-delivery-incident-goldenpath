@@ -1,0 +1,7 @@
+{
+  "alerts": [
+    {"service": "ai-gateway", "type": "availability", "severity": "critical"},
+    {"service": "ai-gateway", "type": "latency", "severity": "high"}
+  ]
+}
+

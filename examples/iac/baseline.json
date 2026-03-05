@@ -1,0 +1,17 @@
+{
+  "required_tags": ["owner", "cost_center", "environment"],
+  "required_settings": {
+    "encryption_at_rest": true,
+    "encryption_in_transit": true,
+    "public_access": false
+  },
+  "pinned_versions": {
+    "terraform": ">=1.6,<2.0",
+    "providers": {
+      "aws": "~> 5.0",
+      "azurerm": "~> 3.0"
+    }
+  },
+  "required_components": ["ai-gateway", "orchestrator", "observability"]
+}
+

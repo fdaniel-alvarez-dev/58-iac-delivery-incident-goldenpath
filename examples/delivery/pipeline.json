@@ -1,0 +1,10 @@
+{
+  "system": "github-actions",
+  "required_checks": ["lint", "test", "contract-validate"],
+  "apply_requires_approval": true,
+  "canary_required": true,
+  "rollback_required": true,
+  "policy_gate_required": true,
+  "notes": "This is a pipeline contract. Real CI YAML varies; the guardrail stays stable."
+}
+

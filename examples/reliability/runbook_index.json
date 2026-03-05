@@ -1,0 +1,8 @@
+{
+  "runbooks": [
+    {"id": "iac-drift-prevention", "path": "docs/runbooks/iac-drift-prevention.md"},
+    {"id": "safe-delivery-goldenpath", "path": "docs/runbooks/safe-delivery-goldenpath.md"},
+    {"id": "incident-response-ai-platform", "path": "docs/runbooks/incident-response-ai-platform.md"}
+  ]
+}
+
